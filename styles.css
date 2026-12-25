@@ -1,0 +1,636 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@400;600;800&display=swap");
+
+:root {
+  --fondo: #050505;
+  --tarjeta: #0e0e11;
+  --borde: #232329;
+  --texto: #eef0ff;
+  --gris: #a1a1aa;
+  --degrade: linear-gradient(120deg, #a855f7, #22d3ee, #a855f7);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: Manrope, sans-serif;
+  line-height: 1.6;
+  color: var(--texto);
+  background-color: var(--fondo);
+  background-image:
+    radial-gradient(circle at 10% 10%, #160a26, transparent 40%),
+    radial-gradient(circle at 90% 45%, #07161b, transparent 35%);
+}
+
+h1,
+h2,
+h3,
+.logo {
+  font-family: "Archivo Black", sans-serif;
+  line-height: 1.2;
+}
+
+h1,
+h2 {
+  color: #8ff7ea;
+  text-transform: uppercase;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 8vw, 5.5rem);
+  line-height: 1;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 24px;
+  transition: 0.3s;
+}
+
+h2:hover {
+  text-shadow: 0 0 24px #a855f7;
+}
+
+h3 {
+  font-family: Manrope, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+a {
+  color: var(--texto);
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Menú fijo con efecto de vidrio */
+.barra {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: rgba(5, 5, 5, 0.75);
+  backdrop-filter: blur(12px);
+}
+
+.barra nav,
+.barra ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px;
+}
+
+.barra nav {
+  justify-content: space-between;
+  padding: 14px 0;
+}
+
+.logo {
+  font-size: 1.4rem;
+}
+
+.barra li a {
+  color: var(--gris);
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+
+.barra li a:hover {
+  color: #22d3ee;
+}
+
+/* Dos columnas */
+.dos,
+.fila {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.dos {
+  align-items: center;
+  justify-content: space-between;
+}
+
+.texto {
+  flex: 1 1 320px;
+}
+
+.inicio {
+  padding: 80px 0;
+}
+
+.degradado {
+  display: block;
+  background-image: linear-gradient(120deg, #8ff7ea, #a855f7, #8ff7ea);
+  background-size: 300%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  animation: colores 6s linear infinite;
+}
+
+.saludo,
+.rol,
+.texto p,
+.tarjeta p {
+  color: var(--gris);
+}
+
+.saludo {
+  font-size: 1.2rem;
+}
+
+.rol {
+  margin: 16px 0 28px;
+}
+
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.boton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  font-weight: 600;
+  font-style: normal;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+}
+
+.boton img {
+  width: 18px;
+}
+
+.boton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(168, 85, 247, 0.4);
+}
+
+.principal {
+  background-image: var(--degrade);
+  background-size: 300%;
+  border: none;
+  color: var(--fondo);
+  animation: colores 6s linear infinite;
+}
+
+/* Foto */
+.foto {
+  position: relative;
+  display: flex;
+  flex: 0 1 380px;
+  justify-content: center;
+  align-items: center;
+  height: 440px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid #232329;
+  border-radius: 28px;
+  background-color: var(--tarjeta);
+  background-image:
+    radial-gradient(#a855f7 1.5px, transparent 2px),
+    radial-gradient(#22d3ee 1px, transparent 1.5px);
+  background-size: 22px 22px, 34px 34px;
+  box-shadow: 0 0 60px rgba(168, 85, 247, 0.25);
+  color: var(--gris);
+  animation: puntos 12s linear infinite;
+  transition: 0.3s;
+}
+
+.foto img {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border: 3px solid #8ff7ea;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.foto:hover {
+  border-color: #a855f7;
+  box-shadow: 0 0 35px rgba(168, 85, 247, 0.55);
+}
+
+dl {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
+
+dt,
+dd {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--borde);
+  transition: 0.3s;
+}
+
+dt {
+  flex: 0 0 30%;
+  color: #22d3ee;
+  font-weight: 600;
+}
+
+dd {
+  flex: 0 0 70%;
+}
+
+dt:hover,
+dt:hover + dd,
+dd:hover {
+  border-color: #a855f7;
+  box-shadow: 0 10px 18px -10px #a855f7;
+}
+
+/* Secciones y tarjetas */
+.seccion {
+  padding: 70px 0;
+}
+
+.tarjeta {
+  padding: 24px;
+  border: 1px solid var(--borde);
+  border-radius: 22px;
+  background-color: var(--tarjeta);
+  transition:
+    transform 0.3s,
+    border-color 0.3s,
+    box-shadow 0.3s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-6px);
+  border-color: #a855f7;
+  box-shadow: 0 16px 40px rgba(168, 85, 247, 0.25);
+}
+
+.proyecto {
+  flex: 1 1 280px;
+}
+
+.portada {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  font: 800 3rem "Archivo Black", sans-serif;
+}
+
+.p1 {
+  background: linear-gradient(135deg, #0891b2, #4f46e5);
+}
+
+.p2 {
+  background: linear-gradient(135deg, #4f46e5, #c026d3);
+}
+
+.p3 {
+  background: linear-gradient(135deg, #c026d3, #f43f5e);
+}
+
+.estado {
+  margin-top: 14px;
+  font-size: 0.8rem;
+}
+
+.grupo {
+  flex: 1 1 320px;
+}
+
+.iconos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 14px;
+}
+
+.iconos li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 76px;
+  text-align: center;
+  font-size: 0.75rem;
+  transition:
+    transform 0.3s,
+    filter 0.3s;
+}
+
+.iconos li:hover {
+  filter: drop-shadow(0 0 10px #a855f7);
+  transform: scale(1.18);
+}
+
+.iconos img,
+.iconos strong {
+  width: 46px;
+  height: 46px;
+}
+
+.iconos strong {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+  background: #3b0764;
+  font-size: 0.8rem;
+}
+
+.claro {
+  padding: 3px;
+  border-radius: 50%;
+  background-color: #ffffff;
+}
+
+.linea {
+  margin-bottom: 32px;
+  padding-left: 24px;
+  border-left: 3px solid #a855f7;
+}
+
+.linea li {
+  margin-bottom: 16px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.chips li {
+  padding: 6px 14px;
+  border: 1px solid var(--borde);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  transition: 0.3s;
+}
+
+.chips li:hover {
+  border-color: #a855f7;
+  box-shadow: 0 0 35px rgba(168, 85, 247, 0.55);
+}
+
+.contacto {
+  align-items: stretch;
+}
+
+.correo {
+  overflow-wrap: anywhere;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.correo:hover {
+  text-shadow: 0 0 18px #a855f7;
+}
+
+.tarjeta .correo {
+  color: var(--texto);
+}
+
+address {
+  font-style: normal;
+}
+
+footer {
+  padding: 30px;
+  border-top: 1px solid var(--borde);
+  color: var(--gris);
+  text-align: center;
+}
+
+/* Movimientos */
+.entrada {
+  animation: aparecer 1s ease both;
+}
+
+@keyframes colores {
+  to {
+    background-position: 300%;
+  }
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+}
+
+@keyframes flotar {
+  50% {
+    transform: translateY(-18px);
+  }
+}
+
+@keyframes forma {
+  0%,
+  100% {
+    border-radius: 40% 60% 55% 45%;
+  }
+
+  50% {
+    border-radius: 60% 40% 45% 55%;
+  }
+}
+
+@keyframes puntos {
+  to {
+    background-position: 110px 220px, -170px 170px;
+  }
+}
+
+/* Las secciones aparecen al hacer scroll */
+@supports (animation-timeline: view()) {
+  .seccion {
+    animation: aparecer linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 25%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Nombre: cada letra salta al pasar el mouse */
+.palabra {
+  display: block;
+  white-space: nowrap;
+}
+
+.letra {
+  display: inline-block;
+  transition:
+    transform 0.25s,
+    color 0.6s,
+    text-shadow 0.6s;
+}
+
+.letra:hover {
+  color: #a855f7;
+  text-shadow: 0 0 30px #a855f7;
+  transform: translateY(-12px) rotate(-6deg);
+  transition: 0.1s;
+}
+
+/* Cinta de tecnologías */
+.cinta {
+  overflow: hidden;
+  padding: 18px 0;
+  border-top: 1px solid #232329;
+  border-bottom: 1px solid #232329;
+}
+
+.cinta ul {
+  display: flex;
+  width: max-content;
+  animation: correr 30s linear infinite;
+}
+
+.cinta li {
+  padding-right: 48px;
+  color: #5eb8b0;
+  font-family: "Archivo Black", sans-serif;
+  text-transform: uppercase;
+}
+
+@keyframes correr {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* Órbita de principios */
+.orbita {
+  position: relative;
+  flex: 0 1 380px;
+  height: 380px;
+  margin: 0 auto;
+}
+
+.orbita strong,
+.orbita ul {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+
+.orbita strong {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 130px;
+  height: 130px;
+  margin: -65px;
+  border: 1px solid #a855f7;
+  border-radius: 50%;
+  color: #8ff7ea;
+  font-size: 1.4rem;
+  box-shadow: 0 0 50px rgba(168, 85, 247, 0.5);
+}
+
+.orbita ul {
+  width: 270px;
+  height: 270px;
+  margin: -135px;
+  border: 1px dashed #3f3f46;
+  border-radius: 50%;
+  animation: girar 24s linear infinite;
+}
+
+.orbita li {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 0;
+  height: 0;
+}
+
+.orbita li:nth-child(1) {
+  top: 0;
+  left: 50%;
+}
+
+.orbita li:nth-child(2) {
+  top: 50%;
+  left: 100%;
+}
+
+.orbita li:nth-child(3) {
+  top: 100%;
+  left: 50%;
+}
+
+.orbita li:nth-child(4) {
+  top: 50%;
+  left: 0;
+}
+
+.orbita span {
+  flex: none;
+  width: 112px;
+  padding: 8px;
+  border: 1px solid #232329;
+  border-radius: 14px;
+  background: #0e0e11;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-align: center;
+  transition: 0.3s;
+  animation: girar 24s linear infinite reverse;
+}
+
+.orbita span:hover {
+  border-color: #a855f7;
+  box-shadow: 0 0 35px rgba(168, 85, 247, 0.55);
+}
+
+.orbita:hover ul,
+.orbita:hover span {
+  animation-play-state: paused;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}

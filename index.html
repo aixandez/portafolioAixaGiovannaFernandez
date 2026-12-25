@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aixa Giovanna Fernández | Portafolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="barra">
+    <nav class="contenedor">
+      <a href="#inicio" class="logo">AF</a>
+      <ul>
+        <li><a href="#sobremi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#tecnologias">Tecnologías</a></li>
+        <li><a href="#educacion">Educación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="contenedor">
+    <section id="inicio" class="dos inicio">
+      <article class="texto entrada">
+        <p class="saludo">Hola, soy</p>
+        <h1 aria-label="Aixa Giovanna Fernández">
+          <span class="palabra" aria-hidden="true">
+            <span class="letra">A</span><span class="letra">i</span><span class="letra">x</span><span class="letra">a</span>
+          </span>
+          <span class="palabra" aria-hidden="true">
+            <span class="letra">G</span><span class="letra">i</span><span class="letra">o</span><span class="letra">v</span><span class="letra">a</span><span class="letra">n</span><span class="letra">n</span><span class="letra">a</span>
+          </span>
+          <span class="palabra" aria-hidden="true">
+            <span class="letra">F</span><span class="letra">e</span><span class="letra">r</span><span class="letra">n</span><span class="letra">á</span><span class="letra">n</span><span class="letra">d</span><span class="letra">e</span><span class="letra">z</span><span class="letra">.</span>
+          </span>
+        </h1>
+        <p class="rol">Desarrolladora de software · Tecnologías Web · Full Stack + IA</p>
+        <p class="botones">
+          <a href="cv.pdf" download class="boton principal">Descargar CV</a>
+          <a href="#proyectos" class="boton">Ver proyectos</a>
+        </p>
+      </article>
+
+      <figure class="orbita">
+        <strong>&lt;yo/&gt;</strong>
+        <ul>
+          <li><span>Aprendizaje continuo</span></li>
+          <li><span>Trabajo en equipo</span></li>
+          <li><span>IA con criterio</span></li>
+          <li><span>Compromiso</span></li>
+        </ul>
+      </figure>
+    </section>
+
+    <div class="cinta" aria-hidden="true">
+      <ul>
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>Java</li><li>Node.js</li>
+        <li>Flask</li><li>Express</li><li>PostgreSQL</li><li>SQLite</li><li>Git</li><li>GitHub</li>
+        <li>Selenium</li><li>Swagger</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li>
+        <li>Java</li><li>Node.js</li><li>Flask</li><li>Express</li><li>PostgreSQL</li><li>SQLite</li>
+        <li>Git</li><li>GitHub</li><li>Selenium</li><li>Swagger</li>
+      </ul>
+    </div>
+
+    <section id="sobremi" class="seccion dos">
+      <figure class="foto" role="img" aria-label="Foto de Aixa">
+        <img src="foto.jpg" alt="">
+      </figure>
+      <article class="texto">
+        <h2>Sobre mí</h2>
+        <p>Soy desarrolladora de software y estudiante de tercer año de la Tecnicatura Universitaria en Tecnologías Web. Me considero autodidacta, organizada y apasionada por la tecnología, con facilidad para comunicarme y trabajar en equipo.</p>
+        <dl>
+          <dt>Busco</dt>
+          <dd>Mi primera oportunidad trainee o junior en IT</dd>
+          <dt>Áreas</dt>
+          <dd>Desarrollo, análisis funcional, soporte y gestión</dd>
+          <dt>Ubicación</dt>
+          <dd>Buenos Aires, Argentina</dd>
+          <dt>Idiomas</dt>
+          <dd>Español nativo · Inglés básico</dd>
+        </dl>
+      </article>
+    </section>
+
+    <section id="proyectos" class="seccion">
+      <h2>Proyectos</h2>
+      <div class="fila">
+        <article class="tarjeta proyecto">
+          <figure class="portada p1" aria-hidden="true">{ }</figure>
+          <h3>Traductor miniweb → HTML</h3>
+          <p>Traductor de un lenguaje propio: convierte programas en español simple a HTML y reporta errores con número de línea. Usa un LLM local, con validación y respaldo.</p>
+          <ul class="chips">
+            <li>Python</li>
+            <li>PLY</li>
+            <li>Ollama</li>
+            <li>pytest</li>
+          </ul>
+          <p class="botones">
+            <a class="boton" href="https://github.com/aixandez/ejercicios_taller_de_lenguajes/tree/main/tp_final_traductor" target="_blank">Ver en GitHub</a>
+          </p>
+        </article>
+
+        <article class="tarjeta proyecto">
+          <figure class="portada p2" aria-hidden="true">=^.^=</figure>
+          <h3>Carrito de compras de gatitos</h3>
+          <p>API REST con Flask documentada con Swagger y frontend web conectado a SQLite, con pruebas unitarias y end-to-end.</p>
+          <ul class="chips">
+            <li>Flask</li>
+            <li>SQLite</li>
+            <li>JavaScript</li>
+            <li>Selenium</li>
+          </ul>
+          <p class="botones">
+            <a class="boton" href="https://github.com/aixandez/ejercicios_pweb_2/tree/main/parcial2" target="_blank">Ver en GitHub</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="tecnologias" class="seccion">
+      <h2>Tecnologías</h2>
+      <div class="fila">
+        <article class="tarjeta grupo">
+          <h3>Frontend</h3>
+          <ul class="iconos">
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="">HTML</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="">CSS</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="">JavaScript</li>
+          </ul>
+        </article>
+
+        <article class="tarjeta grupo">
+          <h3>Backend</h3>
+          <ul class="iconos">
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="">Python</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="">Java</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg" alt="">Node.js</li>
+            <li><img class="claro" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flask/flask-original.svg" alt="">Flask</li>
+            <li><img class="claro" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/express/express-original.svg" alt="">Express</li>
+          </ul>
+        </article>
+
+        <article class="tarjeta grupo">
+          <h3>Bases de datos</h3>
+          <ul class="iconos">
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="">PostgreSQL</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/sqlite/sqlite-original.svg" alt="">SQLite</li>
+            <li><strong>SQL</strong>SQL</li>
+          </ul>
+        </article>
+
+        <article class="tarjeta grupo">
+          <h3>APIs y testing</h3>
+          <ul class="iconos">
+            <li><strong>API</strong>REST APIs</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/swagger/swagger-original.svg" alt="">Swagger / OpenAPI</li>
+            <li><strong>F</strong>Flasgger</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/selenium/selenium-original.svg" alt="">Selenium</li>
+            <li><strong>E2E</strong>Pruebas E2E</li>
+          </ul>
+        </article>
+
+        <article class="tarjeta grupo">
+          <h3>Herramientas</h3>
+          <ul class="iconos">
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="">Git</li>
+            <li><img class="claro" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="">GitHub</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/trello/trello-original.svg" alt="">Trello</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="">VS Code</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/eclipse/eclipse-original.svg" alt="">Eclipse</li>
+            <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" alt="">Dev-C++</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="educacion" class="seccion">
+      <h2>Educación</h2>
+      <ol class="linea">
+        <li class="tarjeta">
+          <h3>Desarrollo Full Stack + IA</h3>
+          <p>JPMorgan Chase y Fundación Pescar · Remoto<br>Nov. 2026 – Abril 2027 · Incluye habilidades blandas</p>
+        </li>
+        <li class="tarjeta">
+          <h3>Tecnicatura Universitaria en Tecnologías Web</h3>
+          <p>Universidad Nacional del Oeste · Merlo<br>Febrero 2024 – Julio 2027</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contacto" class="seccion dos contacto">
+      <article class="texto">
+        <h2>¿Tenés una idea? <span class="degradado">Hagámosla realidad.</span></h2>
+        <p>Estoy abierta a nuevos proyectos, oportunidades y aprendizajes.</p>
+      </article>
+      <address class="texto tarjeta">
+        <p class="correo">fernandezaixagiovanna@gmail.com</p>
+        <p class="botones">
+          <a href="mailto:fernandezaixagiovanna@gmail.com" class="boton principal">Enviar mail</a>
+          <a href="cv.pdf" download class="boton">Descargar CV</a>
+          <a href="https://www.linkedin.com/in/aixagiofernandez/" target="_blank" class="boton">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/linkedin/linkedin-original.svg" alt=""> LinkedIn
+          </a>
+          <a href="https://github.com/aixandez" target="_blank" class="boton">
+            <img class="claro" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt=""> GitHub
+          </a>
+        </p>
+      </address>
+    </section>
+  </main>
+
+  <footer>
+    <small>&copy; 2026 Aixa Giovanna Fernández</small>
+  </footer>
+</body>
+
+</html>
