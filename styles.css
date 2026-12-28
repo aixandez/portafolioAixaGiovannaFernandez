@@ -293,9 +293,7 @@ dd:hover {
   box-shadow: 0 16px 40px rgba(168, 85, 247, 0.25);
 }
 
-.proyecto {
-  flex: 1 1 280px;
-}
+.proyecto { flex: 1 1 300px; }
 
 .portada {
   display: flex;
@@ -308,7 +306,7 @@ dd:hover {
 }
 
 .p1 {
-  background: linear-gradient(135deg, #0891b2, #4f46e5);
+  background: linear-gradient(135deg, #22d3ee, #4f46e5);
 }
 
 .p2 {
@@ -316,7 +314,15 @@ dd:hover {
 }
 
 .p3 {
-  background: linear-gradient(135deg, #c026d3, #f43f5e);
+  background: linear-gradient(135deg, #2dd4bf, #a855f7);
+}
+
+.p4 {
+  background: linear-gradient(135deg, #5eead4, #7c3aed);
+}
+
+.p5 {
+  background: linear-gradient(135deg, #a855f7, #22d3ee);
 }
 
 .estado {
