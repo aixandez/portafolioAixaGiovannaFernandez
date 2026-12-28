@@ -634,3 +634,5 @@ footer {
     transform: rotate(360deg);
   }
 }
+
+.contacto h2 { text-transform: none; font-size: 1.6rem; }
