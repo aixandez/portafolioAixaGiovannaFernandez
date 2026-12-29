@@ -84,13 +84,12 @@ ol {
   margin: 0 auto;
 }
 
-/* Menú fijo con efecto de vidrio */
+/* Menú fijo */
 .barra {
   position: sticky;
   top: 0;
   z-index: 10;
-  background-color: rgba(5, 5, 5, 0.75);
-  backdrop-filter: blur(12px);
+  background-color: transparent;
 }
 
 .barra nav,
