@@ -1,9 +1,10 @@
 # Portfolio Personal — Aixa Giovanna Fernández
 
-**Portfolio web personal desarrollado con HTML5 y CSS3**
+**Portfolio web personal desarrollado con HTML5, CSS3 y JavaScript**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## Demo
@@ -16,7 +17,7 @@ La versión publicada está disponible en GitHub Pages y es la forma principal p
 
 Portfolio personal desarrollado como sitio web estático para mostrar mi perfil profesional, trayectoria académica, proyectos y tecnologías.
 
-El proyecto fue construido con HTML5 y CSS3, sin frameworks ni herramientas de compilación, priorizando una estructura sencilla, un diseño responsive y una estética moderna en modo oscuro. Está dirigido a reclutadores, equipos de desarrollo y contactos profesionales que quieran conocer mi perfil, formación y proyectos, y tiene como propósito demostrar mis conocimientos y habilidades en el desarrollo web mediante el uso práctico de HTML5, CSS3, diseño responsive, animaciones y buenas prácticas de maquetado, además de centralizar mi presentación profesional y facilitar el acceso a mis proyectos y perfiles profesionales.
+El proyecto fue construido con HTML5, CSS3 y JavaScript, sin frameworks ni herramientas de compilación, priorizando una estructura sencilla, un diseño responsive y una estética moderna en modo oscuro. Está dirigido a reclutadores, equipos de desarrollo y contactos profesionales que quieran conocer mi perfil, formación y proyectos, y tiene como propósito demostrar mis conocimientos y habilidades en el desarrollo web mediante el uso práctico de estas tecnologías, diseño responsive, animaciones y buenas prácticas de maquetado, además de centralizar mi presentación profesional y facilitar el acceso a mis proyectos y perfiles profesionales.
 
 ## Características principales
 
@@ -29,6 +30,7 @@ El proyecto fue construido con HTML5 y CSS3, sin frameworks ni herramientas de c
 - Tipografías de Google Fonts.
 - Iconos de tecnologías mediante Devicon.
 - Animaciones y transiciones para textos, tarjetas e iconos.
+- Efecto scroll reveal en las secciones, gestionado con JavaScript e `IntersectionObserver`.
 - Soporte para `prefers-reduced-motion`.
 
 ### Contenido
@@ -46,6 +48,7 @@ El proyecto fue construido con HTML5 y CSS3, sin frameworks ni herramientas de c
 | --- | --- |
 | Estructura | HTML5 |
 | Estilos | CSS3, Flexbox, variables CSS |
+| Interactividad | JavaScript (Vanilla) |
 | Tipografías | Google Fonts |
 | Iconos | Devicon |
 | Animaciones | CSS Animations y Transitions |
@@ -58,6 +61,7 @@ El proyecto fue construido con HTML5 y CSS3, sin frameworks ni herramientas de c
 portafolioAixaGiovannaFernandez/
 ├── index.html       # Estructura y contenido del sitio
 ├── styles.css       # Estilos, animaciones y diseño responsive
+├── script.js        # Lógica del scroll reveal
 ├── cv.pdf           # Currículum descargable
 ├── foto.jpg         # Imagen de perfil
 ├── .gitignore
