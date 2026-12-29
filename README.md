@@ -14,7 +14,7 @@ La versión publicada está disponible en GitHub Pages y es la forma principal p
 
 ## Descripción
 
-Portfolio personal de Aixa Giovanna Fernández, desarrollado como sitio web estático para mostrar su perfil profesional, trayectoria académica, proyectos y tecnologías.
+Portfolio personal desarrollado como sitio web estático para mostrar mi perfil profesional, trayectoria académica, proyectos y tecnologías.
 
 El proyecto fue construido con HTML5 y CSS3, sin frameworks ni herramientas de compilación, priorizando una estructura sencilla, un diseño responsive y una estética moderna en modo oscuro. Está dirigido a reclutadores, equipos de desarrollo y contactos profesionales que quieran conocer mi perfil, formación y proyectos, y tiene como propósito demostrar mis conocimientos y habilidades en el desarrollo web mediante el uso práctico de HTML5, CSS3, diseño responsive, animaciones y buenas prácticas de maquetado, además de centralizar mi presentación profesional y facilitar el acceso a mis proyectos y perfiles profesionales.
 
@@ -90,15 +90,6 @@ Luego visita:
 ```text
 http://localhost:5500
 ```
-
-## Personalización
-
-- El contenido principal se modifica en `index.html`.
-- Los estilos, variables de color y animaciones se encuentran en `styles.css`.
-- Los colores globales se pueden ajustar desde el bloque `:root`.
-- Los enlaces de proyectos y redes se pueden actualizar desde `index.html`.
-
-> `cv.pdf` y `foto.jpg` deben permanecer en la raíz del proyecto para que sus enlaces se resuelvan correctamente.
 
 ## Contacto
 
