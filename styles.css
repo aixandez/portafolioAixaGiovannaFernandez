@@ -481,18 +481,28 @@ footer {
 }
 
 /* Las secciones aparecen al hacer scroll */
-@supports (animation-timeline: view()) {
-  .seccion {
-    animation: aparecer linear both;
-    animation-timeline: view();
-    animation-range: entry 0% entry 25%;
-  }
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 @media (prefers-reduced-motion: reduce) {
   * {
     animation: none !important;
     transition: none !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
   }
 }
 
