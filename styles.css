@@ -541,10 +541,19 @@ footer {
 }
 
 .cinta li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   padding-right: 48px;
-  color: #5eb8b0;
-  font-family: "Archivo Black", sans-serif;
-  text-transform: uppercase;
+  color: var(--gris);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cinta li img {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
 }
 
 @keyframes correr {
