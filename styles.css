@@ -562,12 +562,39 @@ footer {
   }
 }
 
-/* Órbita de principios */
+/* Sistema orbital luminoso */
 .orbita {
   position: relative;
+  isolation: isolate;
   flex: 0 1 380px;
   height: 380px;
   margin: 0 auto;
+  background-image:
+    radial-gradient(circle at 12% 22%, rgba(143, 247, 234, 0.8) 0 1px, transparent 2px),
+    radial-gradient(circle at 83% 18%, rgba(168, 85, 247, 0.8) 0 1px, transparent 2px),
+    radial-gradient(circle at 88% 78%, rgba(143, 247, 234, 0.65) 0 1px, transparent 2px),
+    radial-gradient(circle at 14% 82%, rgba(168, 85, 247, 0.7) 0 1px, transparent 2px);
+  background-repeat: no-repeat;
+}
+
+.orbita::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: -1;
+  content: "";
+  pointer-events: none;
+}
+
+.orbita::after {
+  width: 350px;
+  height: 220px;
+  margin: -110px -175px;
+  border: 1px solid rgba(34, 211, 238, 0.2);
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 50% 0%, #8ff7ea 0 4px, transparent 5px);
+  filter: drop-shadow(0 0 5px rgba(34, 211, 238, 0.6));
+  animation: elipse-orbital 32s linear infinite;
 }
 
 .orbita strong,
@@ -584,20 +611,38 @@ footer {
   width: 130px;
   height: 130px;
   margin: -65px;
-  border: 1px solid #a855f7;
+  border: 1px solid rgba(168, 85, 247, 0.85);
   border-radius: 50%;
-  color: #8ff7ea;
+  background: radial-gradient(circle at 35% 28%, #25133b, #0d111a 65%, #07090d);
+  color: #c9fff8;
   font-size: 1.4rem;
-  box-shadow: 0 0 50px rgba(168, 85, 247, 0.5);
+  text-shadow: 0 0 16px rgba(143, 247, 234, 0.75);
+  box-shadow: 0 0 22px rgba(168, 85, 247, 0.55), 0 0 48px rgba(168, 85, 247, 0.22);
 }
 
 .orbita ul {
   width: 270px;
   height: 270px;
   margin: -135px;
-  border: 1px dashed #3f3f46;
+  border: 1px dashed rgba(143, 247, 234, 0.35);
   border-radius: 50%;
-  animation: girar 24s linear infinite;
+  box-shadow:
+    0 0 24px rgba(168, 85, 247, 0.12),
+    inset 0 0 24px rgba(34, 211, 238, 0.06);
+  animation: girar 32s linear infinite;
+}
+
+.orbita ul::before {
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  border-radius: 50%;
+  background: #a855f7;
+  box-shadow: 0 0 12px 3px rgba(168, 85, 247, 0.8);
+  content: "";
 }
 
 .orbita li {
@@ -631,31 +676,44 @@ footer {
 
 .orbita span {
   flex: none;
+  position: relative;
   width: 112px;
-  padding: 8px;
-  border: 1px solid #232329;
-  border-radius: 14px;
-  background: #0e0e11;
+  padding: 10px 12px;
+  border: 1px solid rgba(168, 85, 247, 0.42);
+  border-radius: 16px;
+  background: #050505;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35), 0 0 14px rgba(168, 85, 247, 0.08);
   font-size: 0.75rem;
   font-weight: 800;
   text-align: center;
-  transition: 0.3s;
-  animation: girar 24s linear infinite reverse;
+  transition: border-color 0.3s, box-shadow 0.3s, background 0.3s;
+  animation: brillo-orbital 3.5s ease-in-out infinite, girar 32s linear infinite reverse;
 }
 
 .orbita span:hover {
   border-color: #a855f7;
-  box-shadow: 0 0 35px rgba(168, 85, 247, 0.55);
-}
-
-.orbita:hover ul,
-.orbita:hover span {
-  animation-play-state: paused;
 }
 
 @keyframes girar {
   to {
     transform: rotate(360deg);
+  }
+}
+
+@keyframes elipse-orbital {
+  to {
+    transform: rotate(332deg);
+  }
+}
+
+@keyframes brillo-orbital {
+  0%,
+  100% {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35), 0 0 14px rgba(168, 85, 247, 0.08);
+  }
+
+  50% {
+    box-shadow: 0 0 24px rgba(168, 85, 247, 0.28);
   }
 }
 
